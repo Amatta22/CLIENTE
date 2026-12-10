@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; background: #f4f4f4; }
+.cadastro { max-width: 480px; margin: 40px auto; padding: 24px;
+            background: #fff; border-radius: 8px; }
+form { display: grid; gap: 8px; margin-bottom: 16px; }
+input, button { padding: 8px; font-size: 16px; border: 1px solid #ddd; border-radius: 4px; }
+input { width: 100%; box-sizing: border-box; }
+button { cursor: pointer; background: #fff; }
+button:hover { background: #f9f9f9; }
+#busca { margin-bottom: 16px; }
+ul { list-style: none; padding: 0; }
+li { display: flex; align-items: center; gap: 8px;
+     padding: 8px 0; border-bottom: 1px solid #ddd; }
+li span { flex: 1; }
+li button { font-size: 14px; padding: 6px 12px; }
